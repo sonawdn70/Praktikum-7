@@ -175,9 +175,11 @@ Metode,"
   +hapus(nama): Menghapus record berdasarkan nama yang diinput.
   +ubah(nama): Mengubah nilai NIM dan Nilai berdasarkan nama.
 
-   3. Flowchart Program Utama
+3. Flowchart Program Utama
 Flowchart ini menggambarkan alur kerja utama dari fungsi main_menu() yang menangani interaksi pengguna dan pemanggilan method dari class DaftarNilaiMahasiswa.
+
 Deskripsi Alur (Flow)
+
 Start: Program dimulai.
 
 Inisialisasi: Membuat instance dari class DaftarNilaiMahasiswa.
